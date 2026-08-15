@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rose Svetich | Voice Actor</title>
+  <meta name="description" content="Rose Svetich VA portfolio.">
+  <meta name="robots" content="index, follow">
+
+  <style>
+    :root {
+      --bg: #f5f5f5;
+      --surface: #ffffff;
+      --surface-alt: #eeeeee;
+      --text: #171717;
+      --muted: #666666;
+      --line: #d8d8d8;
+      --dark: #111111;
+      --dark-soft: #2a2a2a;
+      --radius: 18px;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img,
+    audio {
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(245, 245, 245, 0.92);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 88px 24px 72px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.08;
+      margin: 0;
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 6.75rem);
+      letter-spacing: -0.07em;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.75rem);
+      letter-spacing: -0.045em;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      margin-top: 24px;
+      font-size: 1.12rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 1px solid var(--dark);
+      background: var(--dark);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 180ms ease, background 180ms ease, color 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: var(--dark-soft);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--dark);
+    }
+
+    .button.secondary:hover {
+      background: var(--dark);
+      color: #ffffff;
+    }
+
+    .portrait-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px;
+    }
+
+    .portrait-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: calc(var(--radius) - 8px);
+      background:
+        linear-gradient(135deg, rgba(0,0,0,0.08), rgba(0,0,0,0.02)),
+        repeating-linear-gradient(
+          45deg,
+          #dddddd,
+          #dddddd 12px,
+          #e9e9e9 12px,
+          #e9e9e9 24px
+        );
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    .section {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 86px 24px;
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 40px;
+      margin-bottom: 42px;
+      align-items: end;
+    }
+
+    .section-copy {
+      font-size: 1.05rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+      gap: 28px;
+    }
+
+    .image-placeholder {
+      min-height: 420px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(135deg, rgba(0,0,0,0.06), rgba(0,0,0,0.015)),
+        repeating-linear-gradient(
+          -45deg,
+          #d9d9d9,
+          #d9d9d9 14px,
+          #eeeeee 14px,
+          #eeeeee 28px
+        );
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel p + p {
+      margin-top: 18px;
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .demo-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .demo-card p {
+      margin-top: 12px;
+      min-height: 76px;
+    }
+
+    .demo-card audio {
+      width: 100%;
+      margin-top: 24px;
+      filter: grayscale(1);
+    }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(300px, 1.15fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .contact-item {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface-alt);
+    }
+
+    .contact-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    form {
+      display: grid;
+      gap: 16px;
+    }
+
+    label {
+      display: grid;
+      gap: 8px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #ffffff;
+      color: var(--text);
+      padding: 14px 16px;
+      font: inherit;
+      outline: none;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: var(--dark);
+      box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.08);
+    }
+
+    textarea {
+      min-height: 160px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.9rem;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 24px;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .section-header,
+      .about-grid,
+      .contact-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 58px;
+      }
+
+      .demo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Rose Vetich home">Rose Svetich</a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#demos">Demos</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Voice Actor</p>
+        <h1 id="hero-title">Rose Svetich</h1>
+        <p class="hero-copy">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button" href="#demos">Demos</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="portrait-card" aria-hidden="true">
+        <div class="portrait-placeholder"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">About Me</h2>
+        </div>
+        <p class="section-copy">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Donec id elit non mi porta gravida.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="image-placeholder" aria-hidden="true"></div>
+
+        <div class="panel">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis. Maecenas faucibus mollis interdum.
+          </p>
+          <p>
+            Cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur. Vestibulum id ligula porta felis euismod semper.
+          </p>
+          <p>
+            Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demos" aria-labelledby="demos-title">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Demos</p>
+          <h2 id="demos-title">Demos</h2>
+        </div>
+        <p class="section-copy">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et.
+        </p>
+      </div>
+
+      <div class="demo-grid">
+        <article class="demo-card">
+          <h3>Commercial Demo</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          <audio controls preload="metadata">
+            <source src="assets/audio/commercial-demo.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="demo-card">
+          <h3>Narration Demo</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          <audio controls preload="metadata">
+            <source src="assets/audio/narration-demo.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="demo-card">
+          <h3>Character Demo</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          <audio controls preload="metadata">
+            <source src="assets/audio/character-demo.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Contact Me</h2>
+        </div>
+        <p class="section-copy">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vitae elit libero, a pharetra augue.
+        </p>
+      </div>
+
+      <div class="contact-wrap">
+        <aside class="panel">
+          <h3>Rose Svetich</h3>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <strong>Email</strong>
+              <span>idk@ur-email.com</span>
+            </div>
+
+            <div class="contact-item">
+              <strong>Website</strong>
+              <span>rosesvetich.com</span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="panel">
+          <form action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST">
+            <input type="hidden" name="_subject" value="Website Contact: Rose Vetich">
+
+            <label for="name">
+              Name
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </label>
+
+            <label for="email">
+              Email
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </label>
+
+            <label for="message">
+              Message
+              <textarea id="message" name="message" required></textarea>
+            </label>
+
+            <button class="button" type="submit">This form doesnt work yet btw :3</button>
+
+            <p class="form-note">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Rose Svetich</span>
+      <span>rosesvetich.com</span>
+    </div>
+  </footer>
+</body>
+</html>
+```
